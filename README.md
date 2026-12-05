@@ -1,4 +1,5 @@
 # ATLAS Site Health Monitor
+[![Site Health Check](https://github.com/unixkid/atlas-site-health/actions/workflows/health.yml/badge.svg?branch=main)](https://github.com/unixkid/atlas-site-health/actions/workflows/health.yml)
 A small SRE portfolio project using Python and GitHub Actions. Checks public HTTP endpoints every six hours and reports status and response time. No external dependencies or cloud credentials required.
 
 ## Run locally
